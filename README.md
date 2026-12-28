@@ -13,23 +13,17 @@
 |---|---|
 | 2025년 4~7월 | Mai-Nova 팀이 기획·개발·발표. Flask, Express, React 저장소 세 개로 개발 |
 | 2025년 이후 | 당시 서버와 자동 배포 종료 |
-| 2026년 9월 | Mai-Nova 조직의 저장소 6개를 `c99-dev` 계정으로 이전 |
-| 2026년 12월 | c99-dev가 세 저장소를 커밋 기록과 함께 [하나로 합치고](https://github.com/c99-dev/AIssue) 구조, 검색 방식, 보안을 고쳐 다시 배포 |
+| 2026년 9월 | Mai-Nova 조직의 저장소를 `c99-dev` 계정으로 이전 |
+| 2026년 12월 | c99-dev가 코드 저장소와 회의록, 팀 자료를 커밋 기록과 함께 [하나로 합치고](https://github.com/c99-dev/AIssue) 구조, 검색 방식, 보안을 고쳐 다시 배포 |
 
-## 저장소와 자료
+## 자료
 
 | 자료 | 내용 |
 |---|---|
 | [AIssue](https://github.com/c99-dev/AIssue) | 화면(React), 웹 API(Express), 분석 서버(Flask), 배포 구성 |
-| [2025년 개발 기록](https://github.com/c99-dev/AIssue/blob/main/docs/2025/README.md) | 합치기 전 세 저장소의 PR과 리뷰 152개 |
-| [AIssue-Overview](https://github.com/c99-dev/AIssue-Overview) | 프로젝트 안내, 2025년 전체 이슈와 wiki |
-| [AIssue-Meeting-Minutes](https://github.com/c99-dev/AIssue-Meeting-Minutes) | 기획·기술 선택·역할 분담 회의록 |
-| [AIssue-Team-Profile](https://github.com/c99-dev/AIssue-Team-Profile) | 팀 소개, 아키텍처·ERD, 원본 발표자료 |
-
-- [프로젝트 보드](https://github.com/users/c99-dev/projects/3)
-- [Overview Wiki](https://github.com/c99-dev/AIssue-Overview/wiki)
-- [팀 소개와 발표 PDF](https://github.com/c99-dev/AIssue-Team-Profile/blob/main/profile/README.md)
-- [시연 영상](https://www.youtube.com/watch?v=ps95XQiVXHI)
+| [2025년 개발 기록](https://github.com/c99-dev/AIssue/blob/main/docs/2025/README.md) | 합치기 전 세 저장소의 PR과 리뷰, [회의록](https://github.com/c99-dev/AIssue/tree/main/docs/2025/meetings), [팀 소개와 발표 자료](https://github.com/c99-dev/AIssue/tree/main/docs/2025/team) |
+| [이슈](https://github.com/c99-dev/AIssue-Overview/issues?q=is%3Aissue) · [wiki](https://github.com/c99-dev/AIssue-Overview/wiki) · [프로젝트 보드](https://github.com/users/c99-dev/projects/3) | 2025년 전체 작업 목록과 학습·문제 해결 기록 |
+| [시연 영상](https://www.youtube.com/watch?v=ps95XQiVXHI) | 2025년 발표 때의 화면 |
 
 ## 2025년에 담당한 부분
 
